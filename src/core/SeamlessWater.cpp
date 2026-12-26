@@ -267,8 +267,8 @@ void Init() {
     }
     const wchar_t* text =
         !host ? L"" SEAMLESS_WATER_NAME " could not start: this version of Spore is not supported. Planet water keeps "
-                L"its seams.\n\n" SEAMLESS_WATER_NAME " supports only Spore Galactic Adventures with the March 2017 "
-                L"patch (SporeApp_ModAPIFix.exe, or Steam's SporeApp.exe)."
+                L"its seams.\n\n" SEAMLESS_WATER_NAME " supports only version 3.1.0.29 (October 2024) of Spore "
+                L"Galactic Adventures, from GOG, Steam or the EA app. If your copy is older, update the game."
               : L"" SEAMLESS_WATER_NAME " could not start: the game's planet water shaders are not the ones it knows, "
                 L"most likely because another mod has replaced them. Planet water keeps that mod's look.";
     MessageBoxW(nullptr, text, ModNameWide, MB_OK | MB_ICONERROR);
