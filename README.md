@@ -4,8 +4,8 @@
 A small *Spore* mod that removes the seams in planet water: the waves, foam and surface pattern on seas and lakes no
 longer break off along lines across the planet.
 
-Current version: **1.1.4**. Download `SeamlessWater.sporemod` from the
-[Seamless Water 1.1.4](../../releases/tag/v1.1.4) release.
+Current version: **1.1.5**. Download `SeamlessWater.sporemod` from the
+[Seamless Water 1.1.5](../../releases/tag/v1.1.5) release.
 
 ## What it changes
 
@@ -69,7 +69,10 @@ shaders of the usual graphics path call the reflection from `src/shaders/WaterRe
 from the same source: once with a stand-in for that file that leaves the colour as it is, which gives byte for byte
 the shader tried in the game, and once with the reflection. The exported function `SeamlessWater_Link` hands the
 second versions over with a contract number, so a change to the water here reaches the reflections by itself, in any
-load order. Alone, Seamless Water draws exactly what it did before.
+load order, as long as both mods know that contract. This version has contract 3, which Truely!NO-LOD:Enchanted 1.0.5
+and older do not know: with them the water keeps its seamless look without reflections, so update both mods together.
+With reflections enabled, the shader keeps reflected terrain visible through the shallow-water fade
+at the shoreline. Alone, Seamless Water draws exactly what it did before.
 
 ## How it works
 
